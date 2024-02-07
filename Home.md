@@ -11,9 +11,9 @@ To be continued...
 
 
 ## In-game 
-- Blocks
-- Tools
-- Machines
+- [Blocks](Blocks)
+- [Tools](Tools)
+- [Machines](Machines)
 - [Natural Generations](Natural-Generations)
-- Ores
-- Weapons
+- [Ores](Ores)
+- [Weapons](Weapons)
