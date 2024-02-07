@@ -1,6 +1,6 @@
 # <div align="middle"> Periodic Table of Elements 元素周期表 </div>
 
-[English](Home)
+[:us: English](Home)
 
 **欢迎来到 Periodic Table of Elements Wiki!**
 ---
