@@ -14,6 +14,7 @@ To be continued...
 - [Blocks](Blocks)
 - [Tools](Tools)
 - [Machines](Machines)
+- [Miscellaneous](Miscellaneous)
 - [Natural Generations](Natural-Generations)
 - [Ores](Ores)
 - [Weapons](Weapons)
