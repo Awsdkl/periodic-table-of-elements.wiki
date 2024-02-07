@@ -8,7 +8,7 @@
 To be continued...
 
 
-## In-game Objects
+## In-game 
 - Blocks
 - Tools
 - Machines
