@@ -2,4 +2,23 @@
 
 ## Natural Generations
 
-- Rubber tree
+### Rubber tree
+
+This is a tree that generates naturally and will grow rubber with its log.
+
+**Including items:**
+
+- Rubber Log
+- Rubber Leave
+- Rubber Wood
+- Rubber Plank
+- Rubber
+- Stripped Rubber Log
+- Stripped Rubber Wood
+
+Generation Biomes: 
+Generation Probability: 
+
+---
+
+
