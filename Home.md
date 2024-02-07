@@ -12,6 +12,6 @@ To be continued...
 - Blocks
 - Tools
 - Machines
-- Natural Generations
+- [Natural Generations](Natural-Generations)
 - Ores
 - Weapons
