@@ -9,6 +9,8 @@
 
 [橡胶树](./zh_cn:自然生成#橡胶树) 的树干
 
+tag: logs
+
 ### 橡胶树叶
 
 `periodic-table-of-elements:rubber_leaves`

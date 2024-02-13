@@ -11,6 +11,8 @@ To be continued...
 
 
 ## In-game 
+
+- [Armors](Armors)
 - [Blocks](Blocks)
 - [Tools](Tools)
 - [Machines](Machines)
@@ -18,3 +20,7 @@ To be continued...
 - [Natural Generations](Natural-Generations)
 - [Ores](Ores)
 - [Weapons](Weapons)
+
+## Developments
+
+- [Tags](Tags)
