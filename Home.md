@@ -11,6 +11,8 @@ To be continued...
 
 
 ## In-game 
+
+- [Armors](Armors)
 - [Blocks](Blocks)
 - [Tools](Tools)
 - [Machines](Machines)
