@@ -8,7 +8,8 @@
 
 The bole of [Rubber Tree](Natural-Generations#rubber-tree).
 
-Tags: minecraft:log minecraft:mineable/axe periodic-table-of-elements:rubber_logs
+Tags: 
+```minecraft:log``` ```minecraft:mineable/axe``` ```periodic-table-of-elements:rubber_logs```
 
 ### Rubber Leaves
 
