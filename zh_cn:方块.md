@@ -48,18 +48,4 @@ tag: logs
 只能用来装饰你的房子  
 |名称|命名空间ID|方块标签|物品标签|本地化键名|
 |---|---------|-------|------|---------|
-|橡胶树原木|`rubber_log`|`minecraft:completes_find_tree_tutorial` `minecraft:lava_pool_stone_cannot_replace`|`minecraft:completes_find_tree_tutorial` `minecraft:logs`|`block.periodic-table-of-elements:rubber_log`|  
-
-$$ 
-\usepackage{booktabs}
-
-\begin{table}[]
-\begin{tabular}{|l|l|l|l|l|}
-\hline
-名称 & 命名空间ID & 方块标签 & 物品标签 & 本地化键名 \\ \hline
-   & 123    &      &      &       \\ \hline
-   & 123    &      &      &       \\ \hline
-   & 123    &      &      &       \\ \hline
-\end{tabular}
-\end{table}
-$$
+|橡胶树原木|`rubber_log`|`minecraft:completes_find_tree_tutorial` `minecraft:lava_pool_stone_cannot_replace`|`minecraft:completes_find_tree_tutorial` `minecraft:logs`|`block.periodic-table-of-elements:rubber_log`|
