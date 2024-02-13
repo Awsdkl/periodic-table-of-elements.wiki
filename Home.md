@@ -20,3 +20,7 @@ To be continued...
 - [Natural Generations](Natural-Generations)
 - [Ores](Ores)
 - [Weapons](Weapons)
+
+## Developments
+
+- [Tags](Tags)
