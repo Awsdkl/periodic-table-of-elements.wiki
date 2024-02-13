@@ -51,6 +51,8 @@ tag: logs
 |橡胶树原木|`rubber_log`|`minecraft:completes_find_tree_tutorial` `minecraft:lava_pool_stone_cannot_replace`|`minecraft:completes_find_tree_tutorial` `minecraft:logs`|`block.periodic-table-of-elements:rubber_log`|  
 
 $$ 
+\usepackage{booktabs}
+
 \begin{table}[]
 \begin{tabular}{|l|l|l|l|l|}
 \hline
