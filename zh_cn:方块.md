@@ -48,4 +48,4 @@ tag: logs
 只能用来装饰你的房子  
 |名称|命名空间ID|方块标签|物品标签|
 |-|---------|-------|------|
-|橡胶树原木|`rubber_log`|||
+|橡胶树原木|`rubber_log`|`minecraft:completes_find_tree_tutorial` `minecraft:lava_pool_stone_cannot_replace`||
