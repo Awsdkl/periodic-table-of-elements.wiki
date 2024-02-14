@@ -9,7 +9,8 @@
 The bole of [Rubber Tree](Natural-Generations#rubber-tree).
 
 Tags: 
-```minecraft:log``` ```minecraft:mineable/axe``` ```periodic-table-of-elements:rubber_logs```
+`minecraft:completes_find_tree_tutorial` `minecraft:lava_pool_stone_cannot_replace` `minecraft:logs` `minecraft:logs_that_burn` `minecraft:mineable/axe` `minecraft:parrots_spawnable_on`  
+`periodic-table-of-elements:rubber_logs`
 
 ### Rubber Leaves
 
